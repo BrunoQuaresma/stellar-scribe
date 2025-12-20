@@ -1,7 +1,14 @@
 # Overall considerations
 
-I chose to use Node.js instead of Ruby because I have been working with JavaScript for the past five years and am not currently very familiar with Ruby. Given that, Node.js does not handle terminal prompts very well without additional libraries such as Inquirer. To keep the solution simple, I added tests that cover the use cases described in the challenge documentation.
+I chose to use Node.js instead of Ruby because I have been working with JavaScript for the past five years and am not currently very familiar with Ruby. Additionally, Node.js does not handle terminal prompts particularly well without external libraries such as Inquirer. To keep the solution simple and focused, I added tests that cover the use cases described in the challenge documentation.
 
-## Technical considerations
+## Design considerations
 
-In this challenge, determining whether a product is exempt is based primarily on a set of predefined keywords, and supporting additional products would require manually expanding this list. In a real system, we could improve this by using AI to classify product categories or by maintaining a more comprehensive database of exempt products.
+- Import and formatting logic is abstracted to support multiple input and output strategies. In the future, users could import receipts from sources such as JSON files and format the output in different ways, including custom detail sets or multiple languages.
+- The tax calculator is abstracted to allow support for multiple countries and tax rules.
+- The tax calculator accepts configurable tax exemptions, making it possible to load exempt rules from a database or other external sources in the future.
+
+## Improvements
+
+- Use JSDoc to provide stronger typing and better documentation.
+- Define clearer interfaces. This is more challenging in plain JavaScript due to the lack of native interface support, but it could be improved through stricter conventions or a migration to TypeScript.
