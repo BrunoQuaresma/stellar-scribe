@@ -4,6 +4,7 @@ I chose to use Node.js instead of Ruby because I have been working with JavaScri
 
 ## Design considerations
 
+- Validate input during parsing.
 - Designed with extensibility in mind.
 - Parse and formatting logic is abstracted to support multiple input and output strategies. This enables future support for additional sources and formats, such as JSON and CSV.
 - The tax calculator is abstracted to allow support for multiple countries and varying tax rules.
