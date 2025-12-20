@@ -5,7 +5,7 @@ I chose to use Node.js instead of Ruby because I have been working with JavaScri
 ## Design considerations
 
 - Designed with extensibility in mind.
-- Import and formatting logic is abstracted to support multiple input and output strategies. This enables future support for additional sources and formats, such as JSON and CSV.
+- Parse and formatting logic is abstracted to support multiple input and output strategies. This enables future support for additional sources and formats, such as JSON and CSV.
 - The tax calculator is abstracted to allow support for multiple countries and varying tax rules.
 - The tax calculator accepts configurable tax exemptions, making it possible to load exemption rules from a database or other external sources in the future.
 

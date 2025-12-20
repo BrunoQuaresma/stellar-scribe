@@ -1,7 +1,7 @@
 import { ReceiptItem } from "./receipt.js";
 
-export class TextImporter {
-  import(text) {
+export class TextParser {
+  parse(text) {
     const lines = text.split("\n");
     return lines.filter((l) => l !== "").flatMap(this.#parseLine);
   }

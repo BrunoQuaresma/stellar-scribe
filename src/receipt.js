@@ -5,8 +5,8 @@ export class Receipt {
     this.items = items;
   }
 
-  static import(text, importer) {
-    return new Receipt(importer.import(text));
+  static parse(text, parser) {
+    return new Receipt(parser.parse(text));
   }
 
   format(formatter) {
